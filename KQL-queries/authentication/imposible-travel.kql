@@ -1,0 +1,7 @@
+SigninLogs 
+    where ResultType==0 
+    project UserPrincipalName,
+    TimeGenerated,
+    Location,
+    IPAddress
+Order by  UserPrincipalName asc, TimeGenerated asc

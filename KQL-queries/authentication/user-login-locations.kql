@@ -1,0 +1,3 @@
+SigninLogs
+summarize LoginCount = count() by UserPrincipalName, Location
+order by LoginCount desc 
