@@ -1,4 +1,4 @@
-SigningLogs 
-where ResultType != 0 
-summarize FailedAttemps = coun() by IPAddress
-order by FailedAttempts desc 
+SigningLogs
+|where ResultType != 0 
+|summarize FailedAttemps = coun() by IPAddress
+|order by FailedAttempts desc 

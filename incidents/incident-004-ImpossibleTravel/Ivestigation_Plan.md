@@ -15,3 +15,6 @@ threat hunt, search across all managed endpoints for the SHA-256 hash  and Quick
 
 ## sixth step 
 track all the devices that had contact with the url but didn't download the extension. the latest investigation reveal that 7 users recieve the email, 5 opened the email and get in to the domain and 3 download the extension 
+
+## seventh step 
+look if all the other users had the same pattern

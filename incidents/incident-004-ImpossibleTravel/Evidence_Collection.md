@@ -273,3 +273,68 @@ dlopez@contoso.com	    New PDF Converter Available	    updates@quickpdf-converte
 
 ## sumary 
 an amount of 7 users recieve the same email from the same sender 
+
+## evidence012
+
+| User       | Impossible Travel | Unknown Device | MFA Required | Token Reused |
+| ---------- | ----------------- | -------------- | ------------ | ------------ |
+| jsmith     | yes               | yes            | No           | yes          |
+| amartinez  | no                | no             | Yes          | no           |
+| rwilliams  | yes               | yes            | No           | yes          |
+| lgarcia    | no                | no             | Yes          | no           |
+| pfernandez | no                | no             | Yes          | no           |
+
+## sumary 
+there are two users with the same pattern of compromise (imposible travel, unknow device, Mfa not required, token reused) jsmith, rwilliams and three exposed users 
+
+## evidence 013
+jsmith
+09:56
+Login Costa Rica
+
+09:57
+MFA
+
+10:06
+Session reused Germany
+
+10:08
+Exchange Online
+
+10:09
+Mailbox viewed
+
+10:11
+Inbox search executed
+
+10:13
+SharePoint accessed
+
+10:17
+Downloaded:
+Payroll_2026.xlsx
+
+
+rwilliam
+
+11:42
+Login Costa Rica
+
+11:44
+Session reused Germany
+
+11:46
+Exchange Online
+
+11:48
+Outlook Rule Created
+
+11:49
+Rule:
+Move invoices to RSS Feeds
+
+11:52
+Mailbox accessed
+
+11:55
+Session terminated

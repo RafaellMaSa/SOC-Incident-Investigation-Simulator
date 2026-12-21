@@ -1,0 +1,1 @@
+Users were victims of email phishing campaing, the email contained a link to a malicious browser extension, three of them installed the extensio, allowing the attackers to steal browser session cookies and hijack authenticated Microsoft 365 sessions 

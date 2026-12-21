@@ -3,3 +3,4 @@ A possible Browser credential theft alert was activated, there a supicious exten
 Further investigations reveal that there are more devices with the same hash as the device that issued the alert. all the clues point to a campaing, to know their objectives and scope more investigations are needed
 
 The malicious extension appears to be part of a phishing campaing. Multiple users accessed the same malicious domain within a short period. Three users installed the extension, while two users only visited the website without completing the installation. the common infection vector is suspected to be a phishing email directing users to the domain
+
